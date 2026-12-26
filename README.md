@@ -1,0 +1,1 @@
+# Purple Snow Website\n\nНовогодняя страница с фиолетовым фоном и анимированным снегом.\n\nФайлы: `index.html`, `style.css`, `img/background.png`.\n
